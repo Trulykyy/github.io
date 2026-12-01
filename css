@@ -11,15 +11,32 @@ body {
   color: #000000;
 }
 
-h1 {
+h1, h2 {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  font-size: 24px;
   color: #ffffff;
 }
 
-p {
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  font-size: 22px;
+}
+
+p, li {
   font-family: "Courier New", Courier, monospace;
   font-size: 18px;
   color: rgb(228, 222, 212);
 }
 
+a {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
