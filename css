@@ -1,8 +1,8 @@
 body {
   font-family: system-ui, -apple-system, sans-serif;
-  font-size: 16px;
-  margin: 20px;
-  padding: 15px;
+  font-size: 16 px;
+  margin: 20 px;
+  padding: 15 px;
   color: #1b1c1f;
   background-color: #519109;
 }
@@ -17,17 +17,17 @@ h1, h2 {
 }
 
 h1 {
-  font-size: 28px;
+  font-size: 28 px;
 }
 
 h2 {
-  font-size: 22px;
+  font-size: 22 px;
 }
 
 p, li {
   font-family: "Courier New", Courier, monospace;
-  font-size: 18px;
-  color: rgb(228, 222, 212);
+  font-size: 18 px;
+  color: rgb (228, 222, 212);
 }
 
 a {
@@ -36,7 +36,7 @@ a {
 }
 
 img {
-  max-width: 100%;
+  max-width: 100 %;
   height: auto;
-  border-radius: 8px;
+  border-radius: 8 px;
 }
